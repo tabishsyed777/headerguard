@@ -31,3 +31,55 @@ The baseline covers HSTS, Content-Security-Policy, MIME sniffing, frame protecti
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+## Architecture & Repository Map
+
+```mermaid
+flowchart TD
+    root["headerguard"]
+    root --> n0[".github/ (1 files): GitHub Actions workflows"]
+    root --> n1["reports/ (1 files): Evaluation"]
+    root --> n2["samples/ (1 files): Project file"]
+    root --> n3[".dockerignore: Project file"]
+    root --> n4[".nojekyll: Project file"]
+    root --> n5["app.js: JavaScript module"]
+    root --> ci[".github Workflows (CI)"]
+```
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `headerguard` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 13 |
+| **Primary Languages** | HTML (1), CSS (1), Python (1), JavaScript (1) |
+| **Tests** | None detected |
+| **CI / Workflows** | GitHub Actions |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `.github/` | Directory | 1 | GitHub Actions workflows and templates |
+| `reports/` | Directory | 1 | Evaluation and audit reports |
+| `samples/` | Directory | 1 | Project directory |
+| `.dockerignore` | File | 1 | Project file |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `.nojekyll` | File | 1 | Project file |
+| `app.js` | File | 1 | JavaScript module |
+| `Dockerfile` | File | 1 | Container image definition |
+| `headerguard.py` | File | 1 | Python source module |
+| `index.html` | File | 1 | Web application entry page |
+| `LICENSE` | File | 1 | License terms |
+| `README.md` | File | 1 | Project documentation |
+| `styles.css` | File | 1 | Stylesheet |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Local preview** | `python3 -m http.server 8000` |
